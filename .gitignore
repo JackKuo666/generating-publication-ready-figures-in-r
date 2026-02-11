@@ -1,0 +1,45 @@
+# R specific
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Package files
+*.tar.gz
+*.zip
+
+# Output files
+*.pdf
+*.png
+*.tiff
+*.tif
+*.eps
+*.svg
+*.jpg
+*.jpeg
+
+# Renv
+renv/library/
+renv/staging/
+.lock
+
+# Quarto/Markdown outputs
+*.html
+*.qmd.backup
+*_files/
+*_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*~
+.vscode/
+.idea/
+
+# Temporary files
+tmp/
+temp/

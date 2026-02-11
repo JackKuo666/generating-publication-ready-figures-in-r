@@ -1,0 +1,26 @@
+# Ignore output files
+*.pdf
+*.png
+*.tiff
+*.tif
+*.eps
+*.svg
+*.jpg
+*.jpeg
+
+# Ignore R data files
+.RData
+.Rhistory
+.Ruserdata
+
+# Ignore renv lock files (optional)
+renv.lock
+
+# Ignore generated figures directory
+examples/*.pdf
+examples/*.png
+results/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
